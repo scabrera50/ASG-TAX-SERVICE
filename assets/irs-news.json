@@ -1,7 +1,19 @@
 {
   "source": "https://www.irs.gov/newsroom/news-releases-for-current-month",
-  "checkedAt": "2026-12-02T16:09:08+00:00",
+  "checkedAt": "2026-12-03T18:12:41+00:00",
   "items": [
+    {
+      "url": "https://www.irs.gov/newsroom/irs-announces-new-resources-for-the-federal-scholarship-tax-credit",
+      "title": "IRS announces new resources for the Federal Scholarship Tax Credit",
+      "id": "IR-2026-147",
+      "published": "2026-12-02"
+    },
+    {
+      "url": "https://www.irs.gov/newsroom/irs-marks-10-years-of-individual-online-account",
+      "title": "IRS marks 10 years of Individual Online Account",
+      "id": "IR-2026-146",
+      "published": "2026-12-02"
+    },
     {
       "url": "https://www.irs.gov/newsroom/irs-security-summit-urge-taxpayers-tax-pros-to-pause-verify-report",
       "title": "IRS, Security Summit urge taxpayers, tax pros to “Pause. Verify. Report.”",
@@ -25,18 +37,6 @@
       "title": "IRS Advisory Council issues annual public report",
       "id": "IR-2026-142",
       "published": "2026-11-18"
-    },
-    {
-      "url": "https://www.irs.gov/newsroom/treasury-irs-issue-final-rules-to-help-hardworking-americans-build-a-financially-secure-retirement",
-      "title": "Treasury, IRS issue final rules to help hardworking Americans build a financially secure retirement",
-      "id": "IR-2026-141",
-      "published": "2026-11-17"
-    },
-    {
-      "url": "https://www.irs.gov/newsroom/irs-reminder-take-steps-now-to-make-tax-filing-in-2027-easier",
-      "title": "IRS reminder: Take steps now to make tax filing in 2027 easier",
-      "id": "IR-2026-140",
-      "published": "2026-11-16"
     }
   ]
 }
