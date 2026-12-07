@@ -1,7 +1,13 @@
 {
   "source": "https://www.irs.gov/newsroom/news-releases-for-current-month",
-  "checkedAt": "2026-12-07T08:33:14+00:00",
+  "checkedAt": "2026-12-07T22:54:49+00:00",
   "items": [
+    {
+      "url": "https://www.irs.gov/newsroom/irs-reminder-get-ready-now-for-2027-filing-season",
+      "title": "IRS reminder: Get Ready now for 2027 filing season",
+      "id": "IR-2026-149",
+      "published": "2026-12-07"
+    },
     {
       "url": "https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027",
       "title": "IRS reminder: Saver’s Match begins in 2027",
@@ -31,12 +37,6 @@
       "title": "Interest rates increase for the first quarter of 2027",
       "id": "IR-2026-144",
       "published": "2026-11-24"
-    },
-    {
-      "url": "https://www.irs.gov/newsroom/irs-announces-2027-tax-counseling-for-the-elderly-and-volunteer-income-tax-assistance-program-grants",
-      "title": "IRS announces 2027 Tax Counseling for the Elderly and Volunteer Income Tax Assistance program grants",
-      "id": "IR-2026-143",
-      "published": "2026-11-18"
     }
   ]
 }
