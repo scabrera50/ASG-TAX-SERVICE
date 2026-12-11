@@ -1,7 +1,13 @@
 {
   "source": "https://www.irs.gov/newsroom/news-releases-for-current-month",
-  "checkedAt": "2026-12-11T03:32:02+00:00",
+  "checkedAt": "2026-12-11T20:56:14+00:00",
   "items": [
+    {
+      "url": "https://www.irs.gov/newsroom/irs-reminder-taxpayers-can-correct-digital-asset-reporting-errors",
+      "title": "IRS reminder: Taxpayers can correct digital asset reporting errors",
+      "id": "IR-2026-151",
+      "published": "2026-12-11"
+    },
     {
       "url": "https://www.irs.gov/newsroom/irs-updates-the-form-exempt-organizations-use-to-report-activities-outside-the-us-to-improve-transparency",
       "title": "IRS updates the form exempt organizations use to report activities outside the US to improve transparency",
@@ -31,12 +37,6 @@
       "title": "IRS marks 10 years of Individual Online Account",
       "id": "IR-2026-146",
       "published": "2026-12-02"
-    },
-    {
-      "url": "https://www.irs.gov/newsroom/irs-security-summit-urge-taxpayers-tax-pros-to-pause-verify-report",
-      "title": "IRS, Security Summit urge taxpayers, tax pros to “Pause. Verify. Report.”",
-      "id": "IR-2026-145",
-      "published": "2026-11-30"
     }
   ]
 }
