@@ -1,7 +1,13 @@
 {
   "source": "https://www.irs.gov/newsroom/news-releases-for-current-month",
-  "checkedAt": "2026-12-17T16:37:18+00:00",
+  "checkedAt": "2026-12-17T21:15:45+00:00",
   "items": [
+    {
+      "url": "https://www.irs.gov/newsroom/irs-extends-penalty-relief-for-dyed-diesel-fuel-reporting",
+      "title": "IRS extends penalty relief for dyed diesel fuel reporting",
+      "id": "IR-2026-152",
+      "published": "2026-12-17"
+    },
     {
       "url": "https://www.irs.gov/newsroom/irs-reminder-taxpayers-can-correct-digital-asset-reporting-errors",
       "title": "IRS reminder: Taxpayers can correct digital asset reporting errors",
@@ -30,12 +36,6 @@
       "url": "https://www.irs.gov/newsroom/irs-announces-new-resources-for-the-federal-scholarship-tax-credit",
       "title": "IRS announces new resources for the Federal Scholarship Tax Credit",
       "id": "IR-2026-147",
-      "published": "2026-12-02"
-    },
-    {
-      "url": "https://www.irs.gov/newsroom/irs-marks-10-years-of-individual-online-account",
-      "title": "IRS marks 10 years of Individual Online Account",
-      "id": "IR-2026-146",
       "published": "2026-12-02"
     }
   ]
