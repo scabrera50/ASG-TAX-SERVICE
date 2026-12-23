@@ -1,7 +1,13 @@
 {
   "source": "https://www.irs.gov/newsroom/news-releases-for-current-month",
-  "checkedAt": "2026-12-23T17:20:46+00:00",
+  "checkedAt": "2026-12-23T22:59:00+00:00",
   "items": [
+    {
+      "url": "https://www.irs.gov/newsroom/treasury-irs-provide-guidance-for-the-education-freedom-tax-credit",
+      "title": "Treasury, IRS provide guidance for the Education Freedom Tax Credit",
+      "id": "IR-2026-154",
+      "published": "2026-12-23"
+    },
     {
       "url": "https://www.irs.gov/newsroom/treasury-irs-issue-final-rules-to-protect-refundable-tax-credits-from-abuse-by-illegal-aliens",
       "title": "Treasury, IRS issue final rules to protect refundable tax credits from abuse by illegal aliens",
@@ -31,12 +37,6 @@
       "title": "IRS reminder: Get Ready now for 2027 filing season",
       "id": "IR-2026-149",
       "published": "2026-12-07"
-    },
-    {
-      "url": "https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027",
-      "title": "IRS reminder: Saver’s Match begins in 2027",
-      "id": "IR-2026-148",
-      "published": "2026-12-03"
     }
   ]
 }
