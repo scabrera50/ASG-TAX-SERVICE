@@ -1,7 +1,13 @@
 {
   "source": "https://www.irs.gov/newsroom/news-releases-for-current-month",
-  "checkedAt": "2026-12-29T11:01:41+00:00",
+  "checkedAt": "2026-12-29T18:51:12+00:00",
   "items": [
+    {
+      "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-new-reporting-for-fiscal-sponsorship-arrangements",
+      "title": "Treasury, IRS issue proposed regulations on new reporting for fiscal sponsorship arrangements",
+      "id": "IR-2026-156",
+      "published": "2026-12-29"
+    },
     {
       "url": "https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027",
       "title": "IRS sets an increase in the business standard mileage rate to 76.5 cents per mile for 2027",
@@ -31,12 +37,6 @@
       "title": "IRS reminder: Taxpayers can correct digital asset reporting errors",
       "id": "IR-2026-151",
       "published": "2026-12-11"
-    },
-    {
-      "url": "https://www.irs.gov/newsroom/irs-updates-the-form-exempt-organizations-use-to-report-activities-outside-the-us-to-improve-transparency",
-      "title": "IRS updates the form exempt organizations use to report activities outside the US to improve transparency",
-      "id": "IR-2026-150",
-      "published": "2026-12-08"
     }
   ]
 }
