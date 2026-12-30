@@ -1,7 +1,13 @@
 {
   "source": "https://www.irs.gov/newsroom/news-releases-for-current-month",
-  "checkedAt": "2026-12-30T16:08:10+00:00",
+  "checkedAt": "2026-12-30T22:07:12+00:00",
   "items": [
+    {
+      "url": "https://www.irs.gov/newsroom/a-historic-year-of-the-irs-delivering-for-american-taxpayers",
+      "title": "A Historic year of the IRS delivering for American taxpayers",
+      "id": "IR-2026-157",
+      "published": "2026-12-30"
+    },
     {
       "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-new-reporting-for-fiscal-sponsorship-arrangements",
       "title": "Treasury, IRS issue proposed regulations on new reporting for fiscal sponsorship arrangements",
@@ -31,12 +37,6 @@
       "title": "IRS extends penalty relief for dyed diesel fuel reporting",
       "id": "IR-2026-152",
       "published": "2026-12-17"
-    },
-    {
-      "url": "https://www.irs.gov/newsroom/irs-reminder-taxpayers-can-correct-digital-asset-reporting-errors",
-      "title": "IRS reminder: Taxpayers can correct digital asset reporting errors",
-      "id": "IR-2026-151",
-      "published": "2026-12-11"
     }
   ]
 }
